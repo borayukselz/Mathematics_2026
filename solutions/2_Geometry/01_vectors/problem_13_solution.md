@@ -21,7 +21,7 @@ $$
 - **Spanning vectors in plane $(ABC)$:** $\overrightarrow{AB} = (1, 2, 0)$ and $\overrightarrow{AC} = (0, 1, 1)$
 - **Normal vector to plane $(ABC)$:** $\mathbf{n} = \overrightarrow{AB} \times \overrightarrow{AC} = (2, -1, 1)$
 - **Displacement vector and orthogonality test:** $\overrightarrow{AD} = (2, 5, 1)$ and $\overrightarrow{AD} \cdot \mathbf{n} = 0$
-- **Coplanarity conclusion:** **Yes**, point $D$ **does lie** in the plane determined by $A, B, C$ (the four points $A, B, C, D$ are coplanar)[cite: 9].
+- **Coplanarity conclusion:** **Yes**, point $D$ **does lie** in the plane determined by $A, B, C$ (the four points $A, B, C, D$ are coplanar).
 
 <br>
 
@@ -79,7 +79,7 @@ $$
 \overrightarrow{AD} \cdot \mathbf{n} = (2, 5, 1) \cdot (2, -1, 1) = (2)(2) + (5)(-1) + (1)(1) = 4 - 5 + 1 = 0.
 $$
 
-   - Thus $\overrightarrow{AD} \cdot \mathbf{n} = 0$ holds[cite: 9].
+   - Thus $\overrightarrow{AD} \cdot \mathbf{n} = 0$ holds.
 
 4. **Decide whether $D$ lies in the plane $(ABC)$ and justify the criterion:**
    - **Decision:** **Yes**, $D$ lies in the plane determined by $A, B, C$.

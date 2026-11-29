@@ -58,7 +58,23 @@ $$
 
 <br>
 
-**Property / method used.** **Orthogonal decomposition in $\mathbb{R}^2$:** every vector $u \in \mathbb{R}^2$ splits uniquely as $u = u_\parallel + u_\perp$, where $u_\parallel = \mathrm{proj}_v u = \frac{u \cdot v}{|v|^2}v \in \mathrm{span}(v)$ is parallel to $v$ and $u_\perp = r = u - \mathrm{proj}_v u$ satisfies $u_\perp \cdot v = 0$.
+**Property / method used.** **Orthogonal decomposition in $\mathbb{R}^2$:** every vector $u \in \mathbb{R}^2$ splits uniquely into a parallel component and an orthogonal component
+
+$$
+u = u_\parallel + u_\perp,
+$$
+
+where the parallel projection onto $v$ is
+
+$$
+u_\parallel = \mathrm{proj}_v u = \frac{u \cdot v}{|v|^2}v \in \mathrm{span}(v),
+$$
+
+and the perpendicular component satisfies
+
+$$
+u_\perp = r = u - \mathrm{proj}_v u, \qquad u_\perp \cdot v = 0.
+$$
 
 <br>
 

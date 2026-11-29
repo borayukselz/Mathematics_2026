@@ -42,7 +42,7 @@ $$
 
 <br>
 
-**Property / method used.** *Euclidean inner product orthogonality criterion in $\mathbb{R}^3$:* nonzero vectors $x, y \in \mathbb{R}^3$ satisfy $x \perp y \iff x \cdot y = x_1y_1 + x_2y_2 + x_3y_3 = 0$.
+**Property / method used.** **Euclidean inner product orthogonality criterion in $\mathbb{R}^3$:** nonzero vectors $x, y \in \mathbb{R}^3$ satisfy $x \perp y \iff x \cdot y = x_1y_1 + x_2y_2 + x_3y_3 = 0$.
 
 <br>
 
@@ -55,4 +55,3 @@ $$
 $$
 |u + w|^2 = |(3, 1, -1)|^2 = 9 + 1 + 1 = 11, \qquad |u|^2 + |w|^2 = (1 + 4 + 1) + (4 + 1 + 0) = 6 + 5 = 11.
 $$
-```[cite: 12]

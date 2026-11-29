@@ -54,7 +54,7 @@ $$
 
 <br>
 
-**Property / method used.** *Geometric dot product formula in $\mathbb{R}^3$:* $u \cdot v = |u||v|\cos\theta$ for $\theta \in [0, \pi]$, where $\mathrm{sgn}(u \cdot v) = \mathrm{sgn}(\cos\theta)$ classifies $\theta$ as acute ($u \cdot v > 0$), right ($u \cdot v = 0$), or obtuse ($u \cdot v < 0$) before computing $\theta = \arccos\left(\frac{u \cdot v}{|u||v|}\right)$.
+**Property / method used.** **Geometric dot product formula in $\mathbb{R}^3$:** $u \cdot v = |u||v|\cos\theta$ for $\theta \in [0, \pi]$, where $\mathrm{sgn}(u \cdot v) = \mathrm{sgn}(\cos\theta)$ classifies $\theta$ as acute ($u \cdot v > 0$), right ($u \cdot v = 0$), or obtuse ($u \cdot v < 0$) before computing $\theta = \arccos\left(\frac{u \cdot v}{|u||v|}\right)$.
 
 <br>
 
@@ -67,4 +67,3 @@ $$
 $$
 |u|^2 + |v|^2 - 2|u||v|\cos\left(\frac{\pi}{3}\right) = 2 + 2 - 2(\sqrt{2})(\sqrt{2})\left(\frac{1}{2}\right) = 4 - 2 = 2 = |u - v|^2.
 $$
-```[cite: 9]

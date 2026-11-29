@@ -51,7 +51,7 @@ $$
 
 <br>
 
-**Property / method used.** *Vector space axioms in $\mathbb{R}^3$ (componentwise addition and scalar multiplication):* operations are performed coordinate by coordinate, satisfying associativity and additive inverse properties so that $(u + v) - v = u + (v - v) = u + \mathbf{0} = u$.
+**Property / method used.** **Vector space axioms in $\mathbb{R}^3$ (componentwise addition and scalar multiplication):** operations are performed coordinate by coordinate, satisfying associativity and additive inverse properties so that $(u + v) - v = u + (v - v) = u + \mathbf{0} = u$.
 
 <br>
 
@@ -60,4 +60,3 @@ $$
 $$
 (u + v) - v = (1, 3, 5) - (-1, 4, 2) = (1 - (-1), \ 3 - 4, \ 5 - 2) = (2, -1, 3) = u.
 $$
-```[cite: 11]

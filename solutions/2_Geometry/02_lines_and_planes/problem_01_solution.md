@@ -6,7 +6,7 @@ Using points $A = (1, 2)$ and $B = (4, -1)$, we find:
 
 $$\vec{d} = \vec{AB} = B - A = (4 - 1, -1 - 2) = (3, -3)$$
 
-*(Note: We can also simplify this direction vector to $\vec{v} = (1, -1)$ by dividing by $3$.)*
+Note: We can also simplify this direction vector to $\vec{v} = (1, -1)$ by dividing by $3$.
 
 **2. Parametric Form:**
 
@@ -28,7 +28,7 @@ From the general form $Ax + By + C = 0$, a **normal vector** is directly read fr
 
 $$\vec{n} = (1, 1)$$
 
-*(Notice that $\vec{d} \cdot \vec{n} = 3(1) + (-3)(1) = 0$, confirming they are perpendicular.)*
+Note: $\vec{d} \cdot \vec{n} = 3(1) + (-3)(1) = 0$, confirming they are perpendicular.
 
 **4. Verification:**
 

@@ -37,62 +37,22 @@ For each surface, describe the cross-sections $x = 0$, $y = 0$, and $z = c$, the
 **Main steps.**
 
 1. **Analyze the cross-sections of $z = x^2 + y^2$ (Circular Paraboloid):**
-
-   - **Vertical trace $x = 0$ (in the $yz$-plane):**
-     Setting $x = 0$ yields:
-
-$$
-z = y^2, \qquad x = 0.
-$$
-
-     This is a standard parabola with vertex $(0, 0, 0)$ opening **upward** along the $+z$-axis.
-
-   - **Vertical trace $y = 0$ (in the $xz$-plane):**
-     Setting $y = 0$ yields:
-
-$$
-z = x^2, \qquad y = 0.
-$$
-
-     This is an identical parabola with vertex $(0, 0, 0)$ opening **upward** along the $+z$-axis.
-
-   - **Horizontal cross-sections $z = c$ (parallel to the $xy$-plane):**
-     Setting $z = c$ gives $x^2 + y^2 = c$:
+   - **Vertical trace $x = 0$ (in the $yz$-plane):** Setting $x = 0$ yields $z = y^2$ (with $x = 0$), which is a standard parabola with vertex $(0, 0, 0)$ opening **upward** along the $+z$-axis.
+   - **Vertical trace $y = 0$ (in the $xz$-plane):** Setting $y = 0$ yields $z = x^2$ (with $y = 0$), which is an identical parabola with vertex $(0, 0, 0)$ opening **upward** along the $+z$-axis.
+   - **Horizontal cross-sections $z = c$ (parallel to the $xy$-plane):** Setting $z = c$ gives $x^2 + y^2 = c$:
      - For $c > 0$: a circle centered at $(0, 0, c)$ with radius $r(c) = \sqrt{c}$, widening smoothly as $c$ increases.
      - For $c = 0$: $x^2 + y^2 = 0$, which collapses to the single vertex point $(0, 0, 0)$.
      - For $c < 0$: $x^2 + y^2 = c < 0$ has no real solutions, so the cross-section is empty ($\emptyset$).
-
-   - **Qualitative sketch description ($z = x^2 + y^2$):**
-     Draw a smooth, rotationally symmetric upward-opening bowl resting at the origin $(0, 0, 0)$, formed by rotating the parabola $z = x^2$ around the $+z$-axis, with horizontal circular rims of radius $\sqrt{c}$ at each height $z = c > 0$.
+   - **Qualitative sketch description ($z = x^2 + y^2$):** Draw a smooth, rotationally symmetric upward-opening bowl resting at the origin $(0, 0, 0)$, formed by rotating the parabola $z = x^2$ around the $+z$-axis, with horizontal circular rims of radius $\sqrt{c}$ at each height $z = c > 0$.
 
 2. **Analyze the cross-sections of $z = x^2 - y^2$ (Hyperbolic Paraboloid):**
-
-   - **Vertical trace $x = 0$ (in the $yz$-plane):**
-     Setting $x = 0$ yields:
-
-$$
-z = -y^2, \qquad x = 0.
-$$
-
-     This is a parabola with vertex $(0, 0, 0)$ opening **downward** along the $-z$-axis.
-
-   - **Vertical trace $y = 0$ (in the $xz$-plane):**
-     Setting $y = 0$ yields:
-
-$$
-z = x^2, \qquad y = 0.
-$$
-
-     This is a parabola with vertex $(0, 0, 0)$ opening **upward** along the $+z$-axis.
-
-   - **Horizontal cross-sections $z = c$ (parallel to the $xy$-plane):**
-     Setting $z = c$ gives $x^2 - y^2 = c$:
+   - **Vertical trace $x = 0$ (in the $yz$-plane):** Setting $x = 0$ yields $z = -y^2$ (with $x = 0$), which is a parabola with vertex $(0, 0, 0)$ opening **downward** along the $-z$-axis.
+   - **Vertical trace $y = 0$ (in the $xz$-plane):** Setting $y = 0$ yields $z = x^2$ (with $y = 0$), which is a parabola with vertex $(0, 0, 0)$ opening **upward** along the $+z$-axis.
+   - **Horizontal cross-sections $z = c$ (parallel to the $xy$-plane):** Setting $z = c$ gives $x^2 - y^2 = c$:
      - For $c > 0$: a hyperbola $x^2 - y^2 = c$ with vertices at $(\pm\sqrt{c}, 0, c)$ opening left and right along the $x$-direction.
      - For $c = 0$: $x^2 - y^2 = 0 \implies (x - y)(x + y) = 0$, giving two intersecting straight lines $y = x$ and $y = -x$ in the plane $z = 0$ that cross at $(0, 0, 0)$.
      - For $c < 0$: rewriting as $y^2 - x^2 = |c|$ gives a hyperbola with vertices at $(0, \pm\sqrt{|c|}, c)$ opening front and back along the $y$-direction.
-
-   - **Qualitative sketch description ($z = x^2 - y^2$):**
-     Draw a three-dimensional saddle centered at $(0, 0, 0)$: along the $x$-axis the surface curves upward like a valley ($z = x^2$), while along the $y$-axis it arches downward like a ridge ($z = -y^2$), so the origin is simultaneously a local minimum in the $x$-direction and a local maximum in the $y$-direction.
+   - **Qualitative sketch description ($z = x^2 - y^2$):** Draw a three-dimensional saddle centered at $(0, 0, 0)$: along the $x$-axis the surface curves upward like a valley ($z = x^2$), while along the $y$-axis it arches downward like a ridge ($z = -y^2$), so the origin is simultaneously a local minimum in the $x$-direction and a local maximum in the $y$-direction.
 
 3. **Direct comparison:**
    - **Curvature:** $z = x^2 + y^2$ has positive curvature in both coordinate planes, while $z = x^2 - y^2$ has opposite curvatures (upward in $xz$, downward in $yz$).

@@ -37,7 +37,7 @@ $$
    - Since $x \to 4$ considers only $x \neq 4$, we can cancel $(x - 4) \neq 0$:
 
 $$
-\frac{x - 4}{(x - 4)\left(\sqrt{x} + 2\right)} = \color{#38bdf8}{\frac{1}{\sqrt{x} + 2} \qquad (x \ge 0, \; x \neq 4).}
+\frac{x - 4}{(x - 4)\left(\sqrt{x} + 2\right)} = \color{#38bdf8}{\frac{1}{\sqrt{x} + 2}} \qquad (x \ge 0, \, x \neq 4).
 $$
 
    - Now the denominator is continuous and non-zero at $x = 4$, so direct substitution gives
@@ -50,7 +50,7 @@ $$
    - **Shared algebraic mechanism:** Both exercises use $(a - b)(a + b) = a^2 - b^2$ to eliminate a difference involving a square root ($\sqrt{n^2 + 5n} - n$ in Exercise 3; $\sqrt{x} - 2$ here) and replace the minus sign with a harmless sum of positive terms ($\sqrt{n^2 + 5n} + n$ vs. $\sqrt{x} + 2$) in the denominator.
    - **Difference in indeterminate type and follow-up step:**
      - In **Exercise 3**, the limit is at $n \to \infty$ with type $\color{#fbbf24}{\infty - \infty}$; conjugation cancels the leading $n^2$ terms to produce $\frac{5n}{\sqrt{n^2 + 5n} + n}$ ($\frac{\infty}{\infty}$), which is then resolved by **dividing by $n$**.
-     - In **Exercise 8**, the limit is at a finite point $x \to 4$ with type $\color{#fbbf24}{\frac{0}{0}}$; conjugation turns $\sqrt{x} - 2$ into $x - 4$, which is then resolved by **canceling the common factor $(x - 4)$** (equivalently viewing $x - 4 = (\sqrt{x} - 2)(\sqrt{x} + 2)$).
+     - In **Exercise 8**, the limit is at a finite point $x \to 4$ with type $\color{#fbbf24}{\frac{0}{0}}$; conjugation turns $\sqrt{x} - 2$ into $x - 4$, which is then resolved by **canceling the common factor $(x - 4)$**, equivalently viewing $x - 4 = (\sqrt{x} - 2)(\sqrt{x} + 2)$.
 
 <br>
 

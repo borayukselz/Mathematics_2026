@@ -28,7 +28,7 @@ $$
 x^2 + y^2 = r(c)^2,
 $$
 
-     where $r(c) > 0$ is the radius at height $z = c$.
+   - Here $r(c) > 0$ is the radius at height $z = c$.
    - **Single point at $z = 0$:** When $c = 0$, the circle shrinks to a single point at the origin $(0, 0, 0)$, requiring $r(0) = 0$ (and no real points for $c < 0$).
    - **Increasing radius for $z > 0$:** As $c$ increases above $0$, $r(c)^2$ must be a strictly increasing function of $c$ vanishing at $c = 0$.
 

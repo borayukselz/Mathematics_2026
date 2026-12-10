@@ -22,13 +22,13 @@ For each surface, describe the cross-sections $x = 0$, $y = 0$, and $z = c$, the
 
 **Result.**
 - **$z = x^2 + y^2$ (Elliptic / Circular Paraboloid):**
-  - **$x = 0$ trace:** $z = y^2$ (upward-opening parabola in the $yz$-plane, vertex $(0, 0, 0)$).
-  - **$y = 0$ trace:** $z = x^2$ (upward-opening parabola in the $xz$-plane, vertex $(0, 0, 0)$).
+  - **$x = 0$ trace:** $z = y^2$, an upward-opening parabola in the $yz$-plane with vertex at $(0, 0, 0)$.
+  - **$y = 0$ trace:** $z = x^2$, an upward-opening parabola in the $xz$-plane with vertex at $(0, 0, 0)$.
   - **$z = c$ level sets:** Circle $x^2 + y^2 = c$ of radius $\sqrt{c}$ for $c > 0$, single origin point $(0, 0, 0)$ for $c = 0$, and empty set $\emptyset$ for $c < 0$.
   - **Global shape:** An upward-opening bowl (cup) with global minimum at $(0, 0, 0)$ lying entirely in the half-space $z \ge 0$.
 - **$z = x^2 - y^2$ (Hyperbolic Paraboloid):**
-  - **$x = 0$ trace:** $z = -y^2$ (downward-opening parabola in the $yz$-plane, vertex $(0, 0, 0)$).
-  - **$y = 0$ trace:** $z = x^2$ (upward-opening parabola in the $xz$-plane, vertex $(0, 0, 0)$).
+  - **$x = 0$ trace:** $z = -y^2$, a downward-opening parabola in the $yz$-plane with vertex at $(0, 0, 0)$.
+  - **$y = 0$ trace:** $z = x^2$, an upward-opening parabola in the $xz$-plane with vertex at $(0, 0, 0)$.
   - **$z = c$ level sets:** Hyperbola $x^2 - y^2 = c$ opening along the $x$-axis for $c > 0$, pair of intersecting lines $y = \pm x$ for $c = 0$, and hyperbola $y^2 - x^2 = -c$ opening along the $y$-axis for $c < 0$.
   - **Global shape:** A saddle surface (Pringle-chip shape) with a saddle point at $(0, 0, 0)$, curving upward along the $x$-direction and downward along the $y$-direction.
 

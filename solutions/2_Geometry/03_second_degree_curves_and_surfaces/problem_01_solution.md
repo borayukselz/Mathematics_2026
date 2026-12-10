@@ -28,7 +28,7 @@ For each one, identify the most important features and make a sketch. Explain wh
 
 **Result.**
 1. **$x^2 + y^2 = 9$:** **Circle** centered at $(0, 0)$ with radius $r = 3$.
-2. **$\frac{x^2}{16} + \frac{y^2}{9} = 1$:** **Ellipse** centered at $(0, 0)$ with horizontal semimajor axis $a = 4$ and vertical semiminor axis $b = 3$ (foci at $(\pm\sqrt{7}, 0)$).
+2. **$\frac{x^2}{16} + \frac{y^2}{9} = 1$:** **Ellipse** centered at $(0, 0)$ with horizontal semimajor axis $a = 4$, vertical semiminor axis $b = 3$, and foci at $(\pm\sqrt{7}, 0)$.
 3. **$y^2 = 8x$:** **Parabola** with vertex $(0, 0)$, horizontal symmetry axis $y = 0$, opening right, focus at $(2, 0)$, and directrix $x = -2$.
 4. **$\frac{x^2}{9} - \frac{y^2}{4} = 1$:** **Hyperbola** centered at $(0, 0)$ opening left and right, vertices at $(\pm 3, 0)$, foci at $(\pm\sqrt{13}, 0)$, and asymptotes $y = \pm\frac{2}{3}x$.
 
